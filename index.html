@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product management system</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Prodect management systyem</h1>
+        <!-- product Name -->
+        <div class="row">
+            <input type="text" class="input-form" id="productName" required>
+            <label for="productName">Product Name</label>
+        </div>
+        <!-- product price -->
+        <div class="row">
+            <input type="number" class="input-form" id="productPrice" required>
+            <label for="productPrice">Product Price</label>
+        </div>
+        <!-- product category -->
+        <div class="row">
+            <input type="text" class="input-form" id="producCategory" list="catList" required>
+            <label for="producCategory">Product Category</label>
+            <datalist id="catList">
+                <option>Phone</option>
+                <option>TV</option>
+                <option>Electronics</option>
+                <option>Tablets</option>
+            </datalist>
+        </div>
+        <!-- product descreption -->
+        <div class="row">
+            <textarea type="text" class="input-form" id="productdesc" required ></textarea>
+            <label for="productdesc">Product Descreption</label>
+        </div>
+        <!-- product image -->
+        <div class="row">
+            <input type="file" class="input-form" id="productImage" required>
+            <label id="labelProductImage" for="productImage">Product Image</label>
+        </div>
+        <!-- action button -->
+        <button id="add-btn" onclick="addProduct()" >Add product</button>
+        <button id="update-btn" onclick="updateProduct()" style="display: none;" >Update product</button>
+    </div>
+    <p id="c-name" class="c-name">Name is not correct</p>
+    <div class="container2">
+        <div class="row">
+            <input oninput="searchProducts()" type="text" class="input-form" id="productsearch" required>
+            <label for="productsearch">Search Products</label>
+        </div>
+        <table>
+            <thead>
+                <th>ID</th>
+                <th>Product Image</th>
+                <th>Product Name</th>
+                <th>Product Price</th>
+                <th>Product Category</th>
+                <th>Product Description</th>
+                <th>Actions</th>
+            </thead>
+            <tbody id="tbody">
+                
+            </tbody>
+        </table>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

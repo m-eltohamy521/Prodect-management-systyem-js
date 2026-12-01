@@ -1,0 +1,143 @@
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+h1{
+    text-align: center;
+    margin-top: 100px;
+    font-weight: bold;
+    font-size: 40px;
+}
+.row{
+    width: 70%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    margin-bottom: 20px;
+}
+.input-form{
+    width: 100%;
+    height: 50px;
+    padding: 0px 20px ;
+    border: none;
+    border-bottom: 2px solid #000000a2;
+    border-radius: 5px;
+    font-size: 20px;
+    outline: none;
+    transition: all .3s;
+}
+.input-form:focus{
+    border: none;
+        border-bottom: 2px solid #000dffa2;
+        outline: none;
+        box-shadow: none;
+}
+.input-form:focus + label,
+.input-form:valid + label{
+    position: absolute;
+    top: -5px;
+    color: #000dffa2;
+}
+input::-webkit-calendar-picker-indicator {
+    display: none;
+    opacity: 0;
+}
+label{
+    position: absolute;
+    left: 5px;
+    top: 17px;
+    color: #000000a2;
+    transition: all .3s;
+}
+#productImage{
+    height: 30px;
+    margin-top: 20px;
+}
+#labelProductImage{
+    position: absolute;
+    top: -5px;
+}
+textarea{
+    resize: none;
+    margin-top: 16px;
+    height: 35px !important;
+}
+button{
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+
+}
+.container2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    flex-direction: column;
+}
+table{
+    width: 72%;
+    /* background-color: red; */
+}
+thead{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    gap: 0;
+}
+th{
+    padding: 5px 10px;
+}
+td{
+    text-align: center;
+    vertical-align:middle;
+}
+td span{
+    background-color: red;
+    padding: 2px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+td span:last-child{
+    background-color: rgb(161, 161, 58);
+}
+img{
+    width: 100px;
+}
+.not-result{
+    color: red;
+}
+.span-search{
+    background-color: blue !important;
+    color: white;
+    padding: 0;
+    height: 0;
+    border-radius: 0;
+    text-transform: capitalize !important;
+}
+.c-name{
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 30px;
+    display: none;
+}
